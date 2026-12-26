@@ -535,10 +535,10 @@ export default function Home() {
                             MR. &amp; MRS.
                           </span>
                           <span className="text-[13px] md:text-[14px] font-semibold">
-                            MOYDEEN KP
+                            Moideen KP
                           </span>
                           <span className="text-[13px] md:text-[14px] font-semibold">
-                            ROULATH M
+                          Houlath M 
                           </span>
                           <div
                             className="mt-1.5 text-[10px] leading-snug"

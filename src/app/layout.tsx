@@ -4,17 +4,17 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Ajmal & Nejiha | Wedding Invitation",
   description:
-    "We invite you to the wedding of Ajmal & Nejiha | Sunday, January 10, 2027 | Farooque Masjid, Peruvalathuparamba, Irikkur",
+    "We invite you to the Nikah of Mohammed Ajmal & Nejiha Niyas | Sunday, January 10, 2027 | Farooque Masjid, Peruvalathuparamba, Irikkur",
   openGraph: {
     title: "Ajmal & Nejiha | Wedding Invitation",
     description:
-      "Sunday, January 10, 2027 • 3:30 PM | Farooque Masjid, Peruvalathuparamba, Irikkur",
+      "Sunday, January 10, 2027 • 2:30 PM | Farooque Masjid, Peruvalathuparamba, Irikkur",
     type: "website",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#511419",
+  themeColor: "#4a0d16",
 };
 
 export default function RootLayout({
@@ -32,7 +32,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Ms+Madi&family=The+Nautigal:wght@400;700&family=Uchen&family=Viaoda+Libre&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Viaoda+Libre&display=swap"
           rel="stylesheet"
         />
       </head>
